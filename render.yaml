@@ -1,0 +1,10 @@
+# Render Blueprint — free web service
+# In Render: New > Web Service > point it at the repo containing this folder,
+# or use "Deploy from a Blueprint" with this file in the repo root.
+services:
+  - type: web
+    name: hasnatsclip
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /

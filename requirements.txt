@@ -1,0 +1,11 @@
+# Hasnat Gujjar — requirements
+# No separate ffmpeg install needed.
+# pip installs everything below, including ffmpeg itself.
+yt-dlp
+imageio-ffmpeg
+
+# Optional — only if you want transcription / captions in Hindi / Urdu:
+# openai-whisper
+# Note: Whisper is heavy (it downloads a model on first use).
+# Leave it out if you only want peak-finding and clipping.
+# openai-whisper
